@@ -1,0 +1,299 @@
+{
+  "env": {
+    "version": "5.0.0",
+    "build": "a37564c4df7a",
+    "offline": true,
+    "autoexec": false,
+    "device": "CPU"
+  },
+  "pose": "task",
+  "edited_sha256": "0e3f01d83591c2aef59b1a446bda41dad3f13cb62428bfec713ec3eb9e314fb0",
+  "reopened": true,
+  "default_restored": true,
+  "perturbations": [
+    {
+      "object": "Inner_L",
+      "channel": "location",
+      "axis": "Z",
+      "unit": "mm",
+      "before": 330.50001,
+      "changed": 325.50001,
+      "failures": [
+        {
+          "a": "Inner_L",
+          "b": "Inner_R",
+          "expected": 0,
+          "metric": "dz",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.5,
+          "actual": 4.9999952,
+          "error": 4.9999952,
+          "passed": false
+        },
+        {
+          "a": "InnerEnd_L",
+          "b": "Grip_L",
+          "expected": 413,
+          "metric": "dz",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.5,
+          "actual": 418.0000424,
+          "error": 5.0000424,
+          "passed": false
+        },
+        {
+          "a": "Inner_L",
+          "b": "Grip_L",
+          "expected": 208.5,
+          "metric": "dz",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.5,
+          "actual": 213.5000229,
+          "error": 5.0000229,
+          "passed": false
+        },
+        {
+          "a": "InnerEnd_L",
+          "b": "",
+          "expected": 246,
+          "metric": "z",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 241.0000116,
+          "error": 4.9999884,
+          "passed": false
+        },
+        {
+          "a": "Inner_L",
+          "b": "",
+          "expected": 246,
+          "metric": "min_z",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 241.0000116,
+          "error": 4.9999884,
+          "passed": false
+        },
+        {
+          "a": "Inner_L",
+          "b": "",
+          "expected": 655,
+          "metric": "max_z",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 650.0000358,
+          "error": 4.9999642,
+          "passed": false
+        },
+        {
+          "a": "InnerEnd_L",
+          "b": "Sleeve_L",
+          "expected": 56,
+          "metric": "dz",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 61.0000044,
+          "error": 5.0000044,
+          "passed": false
+        },
+        {
+          "a": "Inner_L",
+          "b": "GripSocket_L",
+          "expected": 205.25,
+          "metric": "dz",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.1,
+          "actual": 210.25002,
+          "error": 5.00002,
+          "passed": false
+        },
+        {
+          "a": "Inner_L",
+          "b": "",
+          "expected": 450.5,
+          "metric": "z",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 445.5000162,
+          "error": 4.9999838,
+          "passed": false
+        },
+        {
+          "a": "Sleeve_L",
+          "b": "Inner_L",
+          "expected": 148.5,
+          "metric": "dz",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 0.5,
+          "actual": 143.5000002,
+          "error": 4.9999998,
+          "passed": false
+        }
+      ],
+      "detected": true
+    }
+  ],
+  "matching_audit": {
+    "material_slots": {
+      "checked": 482,
+      "exceptions": []
+    },
+    "constraints": {
+      "checked": 9,
+      "exceptions": []
+    },
+    "driver_targets": {
+      "checked": 19,
+      "exceptions": []
+    }
+  },
+  "negative": {
+    "object": "Inner_L",
+    "parent": "Handle_Slide",
+    "failed": [
+      {
+        "a": "Inner_L",
+        "b": "Inner_R",
+        "expected": 0,
+        "metric": "dz",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.5,
+        "actual": 120.0000048,
+        "error": 120.0000048,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "Inner_R",
+        "expected": 130,
+        "metric": "distance",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.5,
+        "actual": 176.9180704,
+        "error": 46.9180704,
+        "passed": false
+      },
+      {
+        "a": "InnerEnd_L",
+        "b": "Grip_L",
+        "expected": 413,
+        "metric": "dz",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.5,
+        "actual": 533.000052,
+        "error": 120.000052,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "Grip_L",
+        "expected": 208.5,
+        "metric": "dz",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.5,
+        "actual": 328.5000324,
+        "error": 120.0000324,
+        "passed": false
+      },
+      {
+        "a": "InnerEnd_L",
+        "b": "",
+        "expected": 246,
+        "metric": "z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 126.000002,
+        "error": 119.999998,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "",
+        "expected": 246,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 126.000002,
+        "error": 119.999998,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "",
+        "expected": 655,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 535.0000262,
+        "error": 119.9999738,
+        "passed": false
+      },
+      {
+        "a": "InnerEnd_L",
+        "b": "Sleeve_L",
+        "expected": 56,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 176.0000139,
+        "error": 120.0000139,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "GripSocket_L",
+        "expected": 205.25,
+        "metric": "dz",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.1,
+        "actual": 325.2500296,
+        "error": 120.0000296,
+        "passed": false
+      },
+      {
+        "a": "Inner_L",
+        "b": "",
+        "expected": 450.5,
+        "metric": "z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 330.5000067,
+        "error": 119.9999933,
+        "passed": false
+      },
+      {
+        "a": "Sleeve_L",
+        "b": "Inner_L",
+        "expected": 148.5,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": 28.4999907,
+        "error": 120.0000093,
+        "passed": false
+      }
+    ],
+    "detected": true
+  }
+}
